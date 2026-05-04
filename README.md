@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hola, soy Jorge García 👋
 
-<!--
-**jorge2360/jorge2360** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador Frontend Junior con enfoque en interfaces de usuario y desarrollo web.
 
-Here are some ideas to get you started:
+## Tecnologías
+- React
+- Angular
+- JavaScript
+- HTML
+- CSS
+- Bootstrap
+- Tailwind CSS
+- PHP
+- MySQL
+- GitHub
+- Linux / Windows
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Actualmente
+Estoy fortaleciendo mis habilidades en desarrollo frontend, consumo de APIs REST e integración frontend-backend.
+
+## Proyecto destacado
+Sistema de gestión de pasteles e ingredientes desarrollado con Vue, PHP y MySQL.
